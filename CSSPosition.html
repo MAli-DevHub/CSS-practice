@@ -1,0 +1,45 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Position Property</title>
+    <style>
+.div{
+    height: 100px;
+    width: 100px;
+    border: 2px dashed black;
+}
+#d1{
+    background-color: blue;
+    position: relative;
+    left: 15px;
+    top: 35px;
+
+}
+#d2{
+    background-color: aquamarine;
+    position: static;
+
+}
+#d3{
+    background-color: blanchedalmond;
+    position: fixed;
+    top: 230px;
+}
+#d4{
+    background-color: brown;
+    position: absolute;
+    margin: 50px;
+}
+
+    </style>
+</head>
+<body>
+    <div id="d1" class="div">box 1 relative </div>
+    <div id="d2" class="div">Box 2 static</div>
+    <div id="d3" class="div">Box 3 fixed</div>
+    <div id="d4" class="div">Box 4 Absolute</div>
+
+</body>
+</html>
