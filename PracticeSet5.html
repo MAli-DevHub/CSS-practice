@@ -1,0 +1,66 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Prcatice 5</title>
+    <style>
+        *{
+            margin: 0;
+            padding: 0;
+        }
+nav,a{
+    text-decoration:none;
+    color: black;
+}
+header{
+    background-color: bisque;
+}
+nav{
+    display: flex;
+    justify-content: space-around;
+    height: 50px;
+    padding-top: 30px;
+}
+#d1{
+    height: 300px;
+    border: 1px solid black;
+   display: flex;
+   justify-content: center;
+}
+#mediaque{
+    height: 50px;
+    width: 50px;
+    border: 1px solid black;
+    background-color: green;
+    border-radius: 5px;
+}
+@media screen and (min-width:300px) and (max-width:400px){
+    #mediaque{
+        background-color:blue;
+        height:70px;
+        width: 80px;
+    }
+}
+    </style>
+</head>
+<body>
+    <header>
+        <nav>
+            <a href="Home">Home</a>
+            <a href="About us">AboutUS</a>
+            <a href="ContactUS">ContactUs</a>
+            <a href="History">History</a>
+        </nav>     
+    </header>
+    <main>
+        <div id="d1">
+            <img src="/Images/pexels-kamal-hyder-2155707450-34242360.jpg" alt="img">
+        </div>
+        <br><br><br>
+        <div id="mediaque">
+            Media Query Box
+        </div>
+    </main>
+</body>
+</html>
